@@ -136,13 +136,13 @@ export default function Records({
 
                 <div className="rounded-2xl border bg-card shadow-[0_1px_2px_rgba(20,24,70,0.04)]">
                     <form
-                        className="grid gap-3 border-b p-4 md:grid-cols-[1fr_auto_auto_auto_auto_auto_auto]"
+                        className="grid gap-3 border-b p-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-[minmax(0,1fr)_auto_auto_auto_auto_auto_auto]"
                         onSubmit={(e) => {
                             e.preventDefault();
                             apply(f);
                         }}
                     >
-                        <div className="relative">
+                        <div className="relative sm:col-span-2 lg:col-span-3 2xl:col-span-1">
                             <Search className="absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />
                             <input
                                 value={f.q}

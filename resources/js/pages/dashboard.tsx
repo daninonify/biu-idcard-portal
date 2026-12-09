@@ -78,7 +78,7 @@ export default function Dashboard({
                 <section className="brand-pattern relative overflow-hidden rounded-3xl bg-navy-900 px-6 py-8 text-white shadow-[0_20px_50px_-20px_rgba(30,35,100,0.6)] md:px-10 md:py-10">
                     <div className="absolute -top-24 -right-16 size-80 rounded-full bg-gold-400/25 blur-3xl" />
                     <div className="absolute -bottom-32 left-1/3 size-80 rounded-full bg-navy-500/40 blur-3xl" />
-                    <div className="relative grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+                    <div className="relative grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
                         <div className="max-w-2xl space-y-5">
                             <div>
                                 <div
@@ -272,7 +272,7 @@ export default function Dashboard({
                     />
                 </div>
 
-                <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
+                <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
                     {/* trend */}
                     <Panel
                         title="Cards printed"
@@ -284,7 +284,7 @@ export default function Dashboard({
                             {trend.map((t, i) => (
                                 <div
                                     key={t.date}
-                                    className="group flex h-full flex-1 flex-col items-center justify-end gap-2"
+                                    className="group flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-2"
                                 >
                                     <div className="relative flex w-full flex-1 items-end">
                                         <div

@@ -103,7 +103,7 @@ export default function PrintCard({
                     </Button>
                 </div>
 
-                <div className="grid gap-6 lg:grid-cols-[1fr_340px]">
+                <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
                     <div className="flex flex-wrap items-start justify-center gap-8 rounded-3xl border bg-[radial-gradient(circle_at_30%_20%,oklch(0.95_0.02_275),transparent_60%)] p-8 dark:bg-none">
                         <div className="flex flex-col items-center gap-3">
                             <ScaledCard scale={0.52}>

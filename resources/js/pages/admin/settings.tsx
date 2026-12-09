@@ -45,14 +45,14 @@ function Status({ ok, label }: { ok: boolean; label: string }) {
         <span
             className={
                 ok
-                    ? 'inline-flex items-center gap-1 text-emerald-600'
-                    : 'inline-flex items-center gap-1 text-red-600'
+                    ? 'inline-flex items-start gap-1.5 text-emerald-600'
+                    : 'inline-flex items-start gap-1.5 break-words text-red-600'
             }
         >
             {ok ? (
-                <CheckCircle2 className="size-4" />
+                <CheckCircle2 className="mt-0.5 size-4 shrink-0" />
             ) : (
-                <XCircle className="size-4" />
+                <XCircle className="mt-0.5 size-4 shrink-0" />
             )}{' '}
             {label}
         </span>
@@ -75,7 +75,7 @@ export default function Settings({ settings, system }: Props) {
                     description="Card details used for every new card, and the state of the connected services."
                 />
 
-                <div className="grid gap-6 lg:grid-cols-[1fr_340px]">
+                <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_300px] xl:grid-cols-[minmax(0,1fr)_340px]">
                     <Panel title="Cards">
                         <Form
                             {...update.form()}
@@ -197,12 +197,12 @@ export default function Settings({ settings, system }: Props) {
                                         </div>
                                     </div>
 
-                                    <div className="grid gap-3">
+                                    <div className="grid grid-cols-1 gap-3">
                                         <Label>
                                             Registrar's signature (card back)
                                         </Label>
                                         <div className="flex flex-wrap items-center gap-4 rounded-xl border border-dashed p-4">
-                                            <div className="grid h-20 w-48 place-items-center rounded-lg bg-[repeating-linear-gradient(45deg,#f4f4f6_0_6px,#fff_6px_12px)] ring-1 ring-black/5">
+                                            <div className="grid h-20 w-48 shrink-0 place-items-center overflow-hidden rounded-lg bg-[repeating-linear-gradient(45deg,#f4f4f6_0_6px,#fff_6px_12px)] ring-1 ring-black/5">
                                                 {preview ? (
                                                     <img
                                                         src={preview}
@@ -210,21 +210,21 @@ export default function Settings({ settings, system }: Props) {
                                                         className="max-h-16 max-w-44 object-contain"
                                                     />
                                                 ) : (
-                                                    <div className="flex h-full w-full items-center justify-center gap-3 p-1">
+                                                    <div className="flex h-full w-full items-center justify-center gap-2">
                                                         {settings.legacy_signature_urls.map(
                                                             (u) => (
                                                                 <img
                                                                     key={u}
                                                                     src={u}
                                                                     alt=""
-                                                                    className="h-full max-w-20 rotate-90 object-contain"
+                                                                    className="size-[72px] shrink-0 rotate-90 object-contain"
                                                                 />
                                                             ),
                                                         )}
                                                     </div>
                                                 )}
                                             </div>
-                                            <div className="space-y-2 text-sm">
+                                            <div className="min-w-0 flex-1 basis-56 space-y-2 text-sm">
                                                 <input
                                                     type="file"
                                                     name="registrar_signature"
@@ -240,7 +240,7 @@ export default function Settings({ settings, system }: Props) {
                                                                 : settings.registrar_signature_url,
                                                         );
                                                     }}
-                                                    className="block text-sm file:mr-3 file:rounded-md file:border-0 file:bg-navy-900 file:px-3 file:py-1.5 file:text-sm file:font-medium file:text-white"
+                                                    className="block w-full min-w-0 text-sm file:mr-3 file:rounded-md file:border-0 file:bg-navy-900 file:px-3 file:py-1.5 file:text-sm file:font-medium file:text-white"
                                                 />
                                                 <p className="text-xs text-muted-foreground">
                                                     {settings.registrar_signature_url

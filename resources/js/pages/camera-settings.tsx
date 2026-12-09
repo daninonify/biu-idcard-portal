@@ -77,7 +77,7 @@ export default function CameraSettings() {
                     Changes save automatically on this computer.
                 </div>
 
-                <div className="grid gap-6 lg:grid-cols-[1.2fr_1fr]">
+                <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
                     <Panel
                         title="Camera test"
                         description="Pick the camera, check the picture and the framing guide"

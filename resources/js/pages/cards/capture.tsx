@@ -638,7 +638,7 @@ export default function Capture({
                                     ? `Using ${ENGINES[engine].label}${engine === 'rembg' ? ` · ${REMBG_MODELS[rembgModel]?.label}` : ''} on ${bg}`
                                     : 'Processing…'}
                         </div>
-                        <div className="flex flex-1 justify-end gap-2 sm:flex-none">
+                        <div className="flex flex-1 flex-wrap justify-end gap-2 sm:flex-none">
                             <Button variant="outline" size="lg" asChild>
                                 <Link href={show(card.id)}>Cancel</Link>
                             </Button>

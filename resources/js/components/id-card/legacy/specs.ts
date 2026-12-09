@@ -350,7 +350,7 @@ export const LEGACY_SPECS = {
                     bold: true,
                     italic: false,
                 },
-                color: '#000000',
+                color: '#333333',
             },
             {
                 kind: 'field',
@@ -367,7 +367,7 @@ export const LEGACY_SPECS = {
                     bold: true,
                     italic: false,
                 },
-                color: '#000000',
+                color: '#333333',
             },
             {
                 kind: 'text',

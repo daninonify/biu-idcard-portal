@@ -156,7 +156,7 @@ function Steps({ card }: { card: CardDetail }) {
     return (
         <ol className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             {steps.map((s, i) => (
-                <li key={s.label} className="flex items-center gap-3">
+                <li key={s.label} className="flex min-w-0 items-center gap-3">
                     <span
                         className={cn(
                             'grid size-8 shrink-0 place-items-center rounded-full text-xs font-bold ring-4',
@@ -384,7 +384,7 @@ export default function CardShow({
                     </div>
                 </section>
 
-                <div className="grid gap-6 xl:grid-cols-[1fr_400px]">
+                <div className="grid grid-cols-1 gap-6 xl:grid-cols-[minmax(0,1fr)_400px]">
                     <div className="space-y-6">
                         <Panel
                             title={
@@ -732,7 +732,7 @@ export default function CardShow({
                     <div className="space-y-6">
                         <Panel
                             title="Card preview"
-                            bodyClassName="flex justify-center gap-4 bg-muted/40 rounded-b-2xl py-6"
+                            bodyClassName="flex flex-wrap justify-center gap-4 bg-muted/40 rounded-b-2xl py-6"
                         >
                             <div className="flex flex-col items-center gap-2">
                                 <ScaledCard scale={0.31}>

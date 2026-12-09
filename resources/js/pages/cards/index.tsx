@@ -168,13 +168,13 @@ export default function CardsIndex({
 
                 <div className="rounded-2xl border bg-card shadow-[0_1px_2px_rgba(20,24,70,0.04)]">
                     <div className="flex flex-col gap-3 border-b p-4 md:flex-row md:items-center md:justify-between">
-                        <div className="inline-flex rounded-xl bg-muted p-1">
+                        <div className="flex w-full rounded-xl bg-muted p-1 md:inline-flex md:w-auto">
                             {STATUS_TABS.map((t) => (
                                 <button
                                     key={t.key}
                                     onClick={() => go({ status: t.key })}
                                     className={cn(
-                                        'flex items-center gap-2 rounded-lg px-4 py-1.5 text-sm font-medium transition-all',
+                                        'flex flex-1 items-center justify-center gap-2 rounded-lg px-2 py-1.5 text-sm font-medium transition-all sm:px-4 md:flex-none',
                                         filters.status === t.key
                                             ? 'bg-background text-navy-900 shadow-sm dark:text-white'
                                             : 'text-muted-foreground hover:text-foreground',
